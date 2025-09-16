@@ -1,0 +1,13 @@
+[project]
+name = "emoji-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.22.0",
+    "aiolimiter>=1.2.1",
+    "pillow>=10.4.0",
+    "requests>=2.32.5",
+    "tqdm>=4.67.1",
+]
